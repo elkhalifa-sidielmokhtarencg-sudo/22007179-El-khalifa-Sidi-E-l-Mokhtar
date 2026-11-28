@@ -1,0 +1,7 @@
+# Versions utilisées pour l'exécution du notebook (Python 3.13)
+numpy>=2.0        # testé : 2.5.3
+pandas>=2.2       # testé : 3.0.5
+scikit-learn>=1.4 # testé : 1.9.1
+matplotlib>=3.8   # testé : 3.11.2
+requests>=2.31    # uniquement pour data/raw/telecharger_donnees.py
+jupyter
